@@ -1,0 +1,98 @@
+2026-10-15 08:52:04,341	MainThread/__init__	Server connection class: HTTPClient
+2026-10-15 08:52:04,342	MainThread/_get_possible_printer_profiles	Possible printer types: ['PRUSA_MK4S']
+2026-10-15 08:52:04,342	MainThread/load_settings	Settings loaded: {'type_alias': 'PRUSA_MK4S', 'connection_id': 'prusalink'}
+2026-10-15 08:52:04,342	MainThread/__init__	Loaded printer settings {'type_alias': 'PRUSA_MK4S', 'connection_id': 'prusalink'}
+2026-10-15 08:52:04,342	MainThread/save_settings	Settings saved: {'type_alias': 'PRUSA_MK4S', 'connection_id': 'prusalink'}
+2026-10-15 08:52:04,342	MainThread/_process_bed_clear_state	Bed not clear state change from cloud. New state is: None
+2026-10-15 08:52:04,343	MainThread/__init__	New printer interface for {'IP': '172.21.77.70', 'SNR': '172.21.77.70', 'VID': 'PRSA', 'PID': 'MK4S', 'PASS': 'uZfpE6FZMPbKzN'}
+2026-10-15 08:52:04,343	PrinterInterface/run	Printer interface started
+2026-10-15 08:52:04,343	PrinterInterface/run	Active threads count: 40
+2026-10-15 08:52:04,343	PrinterInterface/_connect_to_server	Connecting to server with printer: {'IP': '172.21.77.70', 'SNR': '172.21.77.70', 'VID': 'PRSA', 'PID': 'MK4S', 'PASS': 'uZfpE6FZMPbKzN'}
+2026-10-15 08:52:04,407	PrinterInterface/connect	Connected to server from: 172.21.76.221 0x4cc5d9dd975dL
+2026-10-15 08:52:04,407	PrinterInterface/_register_with_streamerapi	Printer login request:
+['printer_login', '1suD4llwD59kq5JWzs6TLKw5bSiO1e2mTInswzoPL0Pk8VWcj477aUO4NIdSo1fYe', {'IP': '172.21.77.70', 'SNR': '172.21.77.70', 'VID': 'PRSA', 'PID': 'MK4S', 'PASS': 'uZfpE6FZMPbKzN'}]
+{'no_job_fail': True, 'profiles_version': 'v2', 'select_conn_id': 'prusalink', 'select_printer_type': 'PRUSA_MK4S'} 
+2026-10-15 08:52:04,407	PrinterInterface/pack_and_send	REQ(printer_login):
+{"user_token": "1suD4llwD59kq5JWzs6TLKw5bSiO1e2mTInswzoPL0Pk8VWcj477aUO4NIdSo1fYe", "printer": {"IP": "172.21.77.70", "SNR": "172.21.77.70", "VID": "PRSA", "PID": "MK4S", "PASS": "uZfpE6FZMPbKzN"}, "version": "7.64.3stable3", "message_time": "Thu Oct 15 08:52:04 2026", "camera": "Disable camera", "verbose": true, "no_job_fail": true, "profiles_version": "v2", "select_conn_id": "prusalink", "select_printer_type": "PRUSA_MK4S"}
+2026-10-15 08:52:04,615	PrinterInterface/unpack	RESP(/streamerapi/printer_login):
+b'{"result":true,"printer_token":"fzFK3uRIOnXsap59euXDfTtjB2vLWRuj7VWKJDpBkJ5IzjwXYc4gc7qYuko0wCVdnTR7ydT1ZDbmwho2hCA6OprsiV7cE2dJuYhF2YHrw1OH2LwHTNxCGL8NOuW8Btog","printer_profile":"{\\"name\\":\\"Original Prusa MK4S\\",\\"alias\\":\\"PRUSA_MK4S\\",\\"sender\\":\\"printrun_sender\\",\\"baudrate\\":[115200,250000],\\"end_gcodes\\":[\\"M104 S0\\",\\"M140 S0\\",\\"G28 X0 Y0\\",\\"M84\\"],\\"extruder_count\\":1,\\"min_coords_corner\\":\\"LF\\",\\"v2\\":{\\"connections\\":[{\\"detector\\":\\"USBDetector\\",\\"id\\":\\"serial\\",\\"ids\\":[{\\"PID\\":\\"001A\\",\\"VID\\":\\"2C99\\"}],\\"module\\":\\"printrun_sender\\",\\"name\\":\\"USB connection\\",\\"tooltip\\":\\"A printer is connected a host running 3DPrinterOS with USB cable\\",\\"type\\":\\"USB_SERIAL\\"},{\\"auth_fields\\":[{\\"display\\":\\"IP\\",\\"id\\":\\"IP\\"},{\\"display\\":\\"Password\\",\\"id\\":\\"password\\"}],\\"hostless_print\\":true,\\"id\\":\\"prusalink\\",\\"ids\\":[{\\"PID\\":\\"MK4S\\",\\"VID\\":\\"PRSA\\"}],\\"module\\":\\"prusalink_sender\\",\\"name\\":\\"Network(Prusalink)\\",\\"tooltip\\":\\"Connect using a machine(PC, RPi, etc) running 3DPrinterOS in the same LAN\\",\\"type\\":\\"LAN\\"}],\\"model\\":\\"MK4S\\",\\"vendor\\":\\"Original Prusa\\"},\\"vids_pids\\":[[\\"2C99\\",\\"001A\\"]]}","printer_id":"132977","conn_id":null,"name":"Undefined printer name","current_groups":[{"id":"4295","name":"Student Access - Pre-Workshop","active":false},{"id":"4254","name":"TEST - ESS + Staff","active":false},{"id":"4294","name":"Student Access  - Post Workshop","active":false}]}'
+2026-10-15 08:52:04,615	PrinterInterface/set_name	Printer name changed: Undefined printer name
+2026-10-15 08:52:04,615	PrinterInterface/save_settings	Settings saved: {'type_alias': 'PRUSA_MK4S', 'connection_id': 'prusalink', 'name': 'Undefined printer name'}
+2026-10-15 08:52:04,615	PrinterInterface/set_groups	Groups are set correctly for {'IP': '172.21.77.70', 'SNR': '172.21.77.70', 'VID': 'PRSA', 'PID': 'MK4S', 'PASS': 'uZfpE6FZMPbKzN'} [{'id': '4295', 'name': 'Student Access - Pre-Workshop', 'active': False}, {'id': '4254', 'name': 'TEST - ESS + Staff', 'active': False}, {'id': '4294', 'name': 'Student Access  - Post Workshop', 'active': False}]
+2026-10-15 08:52:04,615	PrinterInterface/_register_with_streamerapi	Successfully connected to server.
+2026-10-15 08:52:04,616	PrinterInterface/_register_with_streamerapi	Setting profile: PRUSA_MK4S
+2026-10-15 08:52:04,616	PrinterInterface/_get_printer_conn_type	Connection type prusalink for Original Prusa MK4S
+2026-10-15 08:52:04,616	PrinterInterface/_connect_to_printer	Connecting to Original Prusa MK4S with using module prusalink_sender
+2026-10-15 08:52:04,616	PrinterInterface/load_settings	Settings loaded: {'type_alias': 'PRUSA_MK4S', 'connection_id': 'prusalink', 'name': 'Undefined printer name'}
+2026-10-15 08:52:05,951	PrinterInterface/register_error	Error N620. Ping to printer(172.21.77.70) is 0.00ms
+2026-10-15 08:52:07,963	PrinterInterface/__init__	Connection timeout
+2026-10-15 08:52:07,963	PrinterInterface/register_error	Error N119. Can't connect to Original Prusa MK4S. Reason: Connection timeout
+2026-10-15 08:52:10,964	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "fzFK3uRIOnXsap59euXDfTtjB2vLWRuj7VWKJDpBkJ5IzjwXYc4gc7qYuko0wCVdnTR7ydT1ZDbmwho2hCA6OprsiV7cE2dJuYhF2YHrw1OH2LwHTNxCGL8NOuW8Btog", "report": {"state": "connecting"}, "error": [{"code": 620, "message": "Ping to printer(172.21.77.70) is 0.00ms", "level": 20}, {"code": 119, "message": "Can't connect to Original Prusa MK4S. Reason: Connection timeout", "level": 50}]}
+2026-10-15 08:52:11,011	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:52:12,969	PrinterInterface/_run	Printer interface closed printer sender
+2026-10-15 08:52:12,969	PrinterInterface/run	Active threads count: 40
+2026-10-15 08:52:12,969	PrinterInterface/_connect_to_server	Connecting to server with printer: {'IP': '172.21.77.70', 'SNR': '172.21.77.70', 'VID': 'PRSA', 'PID': 'MK4S', 'PASS': 'uZfpE6FZMPbKzN'}
+2026-10-15 08:52:12,969	PrinterInterface/_register_with_streamerapi	Printer login request:
+['printer_login', '1suD4llwD59kq5JWzs6TLKw5bSiO1e2mTInswzoPL0Pk8VWcj477aUO4NIdSo1fYe', {'IP': '172.21.77.70', 'SNR': '172.21.77.70', 'VID': 'PRSA', 'PID': 'MK4S', 'PASS': 'uZfpE6FZMPbKzN'}]
+{'no_job_fail': True, 'profiles_version': 'v2', 'select_conn_id': 'prusalink', 'select_printer_type': 'PRUSA_MK4S'} 
+2026-10-15 08:52:12,969	PrinterInterface/pack_and_send	REQ(printer_login):
+{"user_token": "1suD4llwD59kq5JWzs6TLKw5bSiO1e2mTInswzoPL0Pk8VWcj477aUO4NIdSo1fYe", "printer": {"IP": "172.21.77.70", "SNR": "172.21.77.70", "VID": "PRSA", "PID": "MK4S", "PASS": "uZfpE6FZMPbKzN"}, "version": "7.64.3stable3", "message_time": "Thu Oct 15 08:52:12 2026", "camera": "Disable camera", "verbose": true, "no_job_fail": true, "profiles_version": "v2", "select_conn_id": "prusalink", "select_printer_type": "PRUSA_MK4S"}
+2026-10-15 08:52:13,084	PrinterInterface/unpack	RESP(/streamerapi/printer_login):
+b'{"result":true,"printer_token":"fzFK3uRIOnXsap59euXDfTtjB2vLWRuj7VWKJDpBkJ5IzjwXYc4gc7qYuko0wCVdnTR7ydT1ZDbmwho2hCA6OprsiV7cE2dJuYhF2YHrw1OH2LwHTNxCGL8NOuW8Btog","printer_profile":"{\\"name\\":\\"Original Prusa MK4S\\",\\"alias\\":\\"PRUSA_MK4S\\",\\"sender\\":\\"printrun_sender\\",\\"baudrate\\":[115200,250000],\\"end_gcodes\\":[\\"M104 S0\\",\\"M140 S0\\",\\"G28 X0 Y0\\",\\"M84\\"],\\"extruder_count\\":1,\\"min_coords_corner\\":\\"LF\\",\\"v2\\":{\\"connections\\":[{\\"detector\\":\\"USBDetector\\",\\"id\\":\\"serial\\",\\"ids\\":[{\\"PID\\":\\"001A\\",\\"VID\\":\\"2C99\\"}],\\"module\\":\\"printrun_sender\\",\\"name\\":\\"USB connection\\",\\"tooltip\\":\\"A printer is connected a host running 3DPrinterOS with USB cable\\",\\"type\\":\\"USB_SERIAL\\"},{\\"auth_fields\\":[{\\"display\\":\\"IP\\",\\"id\\":\\"IP\\"},{\\"display\\":\\"Password\\",\\"id\\":\\"password\\"}],\\"hostless_print\\":true,\\"id\\":\\"prusalink\\",\\"ids\\":[{\\"PID\\":\\"MK4S\\",\\"VID\\":\\"PRSA\\"}],\\"module\\":\\"prusalink_sender\\",\\"name\\":\\"Network(Prusalink)\\",\\"tooltip\\":\\"Connect using a machine(PC, RPi, etc) running 3DPrinterOS in the same LAN\\",\\"type\\":\\"LAN\\"}],\\"model\\":\\"MK4S\\",\\"vendor\\":\\"Original Prusa\\"},\\"vids_pids\\":[[\\"2C99\\",\\"001A\\"]]}","printer_id":132977,"conn_id":"prusalink","name":"Undefined printer name","current_groups":[{"id":"4295","name":"Student Access - Pre-Workshop","active":false},{"id":"4254","name":"TEST - ESS + Staff","active":false},{"id":"4294","name":"Student Access  - Post Workshop","active":false}]}'
+2026-10-15 08:52:13,085	PrinterInterface/set_name	Printer name kept: Undefined printer name
+2026-10-15 08:52:13,085	PrinterInterface/set_groups	Groups are set correctly for {'IP': '172.21.77.70', 'SNR': '172.21.77.70', 'VID': 'PRSA', 'PID': 'MK4S', 'PASS': 'uZfpE6FZMPbKzN'} [{'id': '4295', 'name': 'Student Access - Pre-Workshop', 'active': False}, {'id': '4254', 'name': 'TEST - ESS + Staff', 'active': False}, {'id': '4294', 'name': 'Student Access  - Post Workshop', 'active': False}]
+2026-10-15 08:52:13,085	PrinterInterface/_register_with_streamerapi	Successfully connected to server.
+2026-10-15 08:52:13,085	PrinterInterface/_register_with_streamerapi	Setting profile: PRUSA_MK4S
+2026-10-15 08:52:13,085	PrinterInterface/_get_printer_conn_type	Connection type prusalink for Original Prusa MK4S
+2026-10-15 08:52:13,085	PrinterInterface/_connect_to_printer	Connecting to Original Prusa MK4S with using module prusalink_sender
+2026-10-15 08:52:13,085	PrinterInterface/load_settings	Settings loaded: {'type_alias': 'PRUSA_MK4S', 'connection_id': 'prusalink', 'name': 'Undefined printer name'}
+2026-10-15 08:52:15,956	PrinterInterface/register_error	Error repeat: N620. Ping to printer(172.21.77.70) is 0.00ms
+2026-10-15 08:52:17,963	PrinterInterface/__init__	Connection timeout
+2026-10-15 08:52:17,963	PrinterInterface/register_error	Error repeat: N119. Can't connect to Original Prusa MK4S. Reason: Connection timeout
+2026-10-15 08:52:20,964	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "fzFK3uRIOnXsap59euXDfTtjB2vLWRuj7VWKJDpBkJ5IzjwXYc4gc7qYuko0wCVdnTR7ydT1ZDbmwho2hCA6OprsiV7cE2dJuYhF2YHrw1OH2LwHTNxCGL8NOuW8Btog", "report": {"state": "connecting"}, "error": [{"code": 620, "message": "Ping to printer(172.21.77.70) is 0.00ms", "level": 20}, {"code": 119, "message": "Can't connect to Original Prusa MK4S. Reason: Connection timeout", "level": 50}]}
+2026-10-15 08:52:21,012	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:52:22,967	PrinterInterface/_run	Printer interface closed printer sender
+2026-10-15 08:52:22,967	PrinterInterface/run	Active threads count: 40
+2026-10-15 08:52:22,967	PrinterInterface/_connect_to_server	Connecting to server with printer: {'IP': '172.21.77.70', 'SNR': '172.21.77.70', 'VID': 'PRSA', 'PID': 'MK4S', 'PASS': 'uZfpE6FZMPbKzN'}
+2026-10-15 08:52:22,967	PrinterInterface/_register_with_streamerapi	Printer login request:
+['printer_login', '1suD4llwD59kq5JWzs6TLKw5bSiO1e2mTInswzoPL0Pk8VWcj477aUO4NIdSo1fYe', {'IP': '172.21.77.70', 'SNR': '172.21.77.70', 'VID': 'PRSA', 'PID': 'MK4S', 'PASS': 'uZfpE6FZMPbKzN'}]
+{'no_job_fail': True, 'profiles_version': 'v2', 'select_conn_id': 'prusalink', 'select_printer_type': 'PRUSA_MK4S'} 
+2026-10-15 08:52:22,968	PrinterInterface/pack_and_send	REQ(printer_login):
+{"user_token": "1suD4llwD59kq5JWzs6TLKw5bSiO1e2mTInswzoPL0Pk8VWcj477aUO4NIdSo1fYe", "printer": {"IP": "172.21.77.70", "SNR": "172.21.77.70", "VID": "PRSA", "PID": "MK4S", "PASS": "uZfpE6FZMPbKzN"}, "version": "7.64.3stable3", "message_time": "Thu Oct 15 08:52:22 2026", "camera": "Disable camera", "verbose": true, "no_job_fail": true, "profiles_version": "v2", "select_conn_id": "prusalink", "select_printer_type": "PRUSA_MK4S"}
+2026-10-15 08:52:23,088	PrinterInterface/unpack	RESP(/streamerapi/printer_login):
+b'{"result":true,"printer_token":"fzFK3uRIOnXsap59euXDfTtjB2vLWRuj7VWKJDpBkJ5IzjwXYc4gc7qYuko0wCVdnTR7ydT1ZDbmwho2hCA6OprsiV7cE2dJuYhF2YHrw1OH2LwHTNxCGL8NOuW8Btog","printer_profile":"{\\"name\\":\\"Original Prusa MK4S\\",\\"alias\\":\\"PRUSA_MK4S\\",\\"sender\\":\\"printrun_sender\\",\\"baudrate\\":[115200,250000],\\"end_gcodes\\":[\\"M104 S0\\",\\"M140 S0\\",\\"G28 X0 Y0\\",\\"M84\\"],\\"extruder_count\\":1,\\"min_coords_corner\\":\\"LF\\",\\"v2\\":{\\"connections\\":[{\\"detector\\":\\"USBDetector\\",\\"id\\":\\"serial\\",\\"ids\\":[{\\"PID\\":\\"001A\\",\\"VID\\":\\"2C99\\"}],\\"module\\":\\"printrun_sender\\",\\"name\\":\\"USB connection\\",\\"tooltip\\":\\"A printer is connected a host running 3DPrinterOS with USB cable\\",\\"type\\":\\"USB_SERIAL\\"},{\\"auth_fields\\":[{\\"display\\":\\"IP\\",\\"id\\":\\"IP\\"},{\\"display\\":\\"Password\\",\\"id\\":\\"password\\"}],\\"hostless_print\\":true,\\"id\\":\\"prusalink\\",\\"ids\\":[{\\"PID\\":\\"MK4S\\",\\"VID\\":\\"PRSA\\"}],\\"module\\":\\"prusalink_sender\\",\\"name\\":\\"Network(Prusalink)\\",\\"tooltip\\":\\"Connect using a machine(PC, RPi, etc) running 3DPrinterOS in the same LAN\\",\\"type\\":\\"LAN\\"}],\\"model\\":\\"MK4S\\",\\"vendor\\":\\"Original Prusa\\"},\\"vids_pids\\":[[\\"2C99\\",\\"001A\\"]]}","printer_id":132977,"conn_id":"prusalink","name":"Undefined printer name","current_groups":[{"id":"4295","name":"Student Access - Pre-Workshop","active":false},{"id":"4254","name":"TEST - ESS + Staff","active":false},{"id":"4294","name":"Student Access  - Post Workshop","active":false}]}'
+2026-10-15 08:52:23,088	PrinterInterface/set_name	Printer name kept: Undefined printer name
+2026-10-15 08:52:23,088	PrinterInterface/set_groups	Groups are set correctly for {'IP': '172.21.77.70', 'SNR': '172.21.77.70', 'VID': 'PRSA', 'PID': 'MK4S', 'PASS': 'uZfpE6FZMPbKzN'} [{'id': '4295', 'name': 'Student Access - Pre-Workshop', 'active': False}, {'id': '4254', 'name': 'TEST - ESS + Staff', 'active': False}, {'id': '4294', 'name': 'Student Access  - Post Workshop', 'active': False}]
+2026-10-15 08:52:23,088	PrinterInterface/_register_with_streamerapi	Successfully connected to server.
+2026-10-15 08:52:23,088	PrinterInterface/_register_with_streamerapi	Setting profile: PRUSA_MK4S
+2026-10-15 08:52:23,088	PrinterInterface/_get_printer_conn_type	Connection type prusalink for Original Prusa MK4S
+2026-10-15 08:52:23,088	PrinterInterface/_connect_to_printer	Connecting to Original Prusa MK4S with using module prusalink_sender
+2026-10-15 08:52:23,088	PrinterInterface/load_settings	Settings loaded: {'type_alias': 'PRUSA_MK4S', 'connection_id': 'prusalink', 'name': 'Undefined printer name'}
+2026-10-15 08:52:23,437	MainThread/close	Closing printer interface of Undefined printer name {'IP': '172.21.77.70', 'SNR': '172.21.77.70', 'VID': 'PRSA', 'PID': 'MK4S', 'PASS': 'uZfpE6FZMPbKzN'}
+2026-10-15 08:52:23,437	MainThread/register_error	Error N99. Printer connection lost
+2026-10-15 08:52:23,437	MainThread/close	Closing printer interface of Undefined printer name {'IP': '172.21.77.70', 'SNR': '172.21.77.70', 'VID': 'PRSA', 'PID': 'MK4S', 'PASS': 'uZfpE6FZMPbKzN'}
+2026-10-15 08:52:24,441	MainThread/register_error	Error repeat: N99. Printer connection lost
+2026-10-15 08:52:24,441	MainThread/close	Closing printer interface of Undefined printer name {'IP': '172.21.77.70', 'SNR': '172.21.77.70', 'VID': 'PRSA', 'PID': 'MK4S', 'PASS': 'uZfpE6FZMPbKzN'}
+2026-10-15 08:52:25,446	MainThread/register_error	Error repeat: N99. Printer connection lost
+2026-10-15 08:52:25,446	MainThread/close	Closing printer interface of Undefined printer name {'IP': '172.21.77.70', 'SNR': '172.21.77.70', 'VID': 'PRSA', 'PID': 'MK4S', 'PASS': 'uZfpE6FZMPbKzN'}
+2026-10-15 08:52:25,954	PrinterInterface/register_error	Error repeat: N620. Ping to printer(172.21.77.70) is 0.00ms
+2026-10-15 08:52:26,451	MainThread/register_error	Error repeat: N99. Printer connection lost
+2026-10-15 08:52:26,451	MainThread/close	Closing printer interface of Undefined printer name {'IP': '172.21.77.70', 'SNR': '172.21.77.70', 'VID': 'PRSA', 'PID': 'MK4S', 'PASS': 'uZfpE6FZMPbKzN'}
+2026-10-15 08:52:27,455	MainThread/register_error	Error repeat: N99. Printer connection lost
+2026-10-15 08:52:27,455	MainThread/close	Closing printer interface of Undefined printer name {'IP': '172.21.77.70', 'SNR': '172.21.77.70', 'VID': 'PRSA', 'PID': 'MK4S', 'PASS': 'uZfpE6FZMPbKzN'}
+2026-10-15 08:52:27,966	PrinterInterface/__init__	Connection timeout
+2026-10-15 08:52:27,966	PrinterInterface/register_error	Error repeat: N119. Can't connect to Original Prusa MK4S. Reason: Connection timeout
+2026-10-15 08:52:28,461	MainThread/register_error	Error repeat: N99. Printer connection lost
+2026-10-15 08:52:28,461	MainThread/close	Closing printer interface of Undefined printer name {'IP': '172.21.77.70', 'SNR': '172.21.77.70', 'VID': 'PRSA', 'PID': 'MK4S', 'PASS': 'uZfpE6FZMPbKzN'}
+2026-10-15 08:52:29,466	MainThread/register_error	Error repeat: N99. Printer connection lost
+2026-10-15 08:52:29,466	MainThread/close	Closing printer interface of Undefined printer name {'IP': '172.21.77.70', 'SNR': '172.21.77.70', 'VID': 'PRSA', 'PID': 'MK4S', 'PASS': 'uZfpE6FZMPbKzN'}
+2026-10-15 08:52:30,471	MainThread/register_error	Error repeat: N99. Printer connection lost
+2026-10-15 08:52:30,471	MainThread/close	Closing printer interface of Undefined printer name {'IP': '172.21.77.70', 'SNR': '172.21.77.70', 'VID': 'PRSA', 'PID': 'MK4S', 'PASS': 'uZfpE6FZMPbKzN'}
+2026-10-15 08:52:30,967	PrinterInterface/_run	Printer interface closed printer sender
+2026-10-15 08:52:30,967	PrinterInterface/close	Closing connection to server
+2026-10-15 08:52:30,967	PrinterInterface/run	Printer interface stopped
+2026-10-15 08:52:31,474	MainThread/close	Closing connection to server

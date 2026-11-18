@@ -1,0 +1,1549 @@
+2026-10-15 08:16:54,976	MainThread/__init__	Server connection class: HTTPClient
+2026-10-15 08:16:54,976	MainThread/_get_possible_printer_profiles	Possible printer types: ['HOST_CMD_EMUL']
+2026-10-15 08:16:54,977	MainThread/__init__	Loaded printer settings {}
+2026-10-15 08:16:54,977	MainThread/_get_possible_printer_profiles	Possible printer types: ['HOST_CMD_EMUL']
+2026-10-15 08:16:54,977	MainThread/save_settings	Settings saved: {'type_alias': 'HOST_CMD_EMUL'}
+2026-10-15 08:16:54,977	MainThread/force_printer_type	Autoselecting printer profile: %sHOST_CMD_EMUL
+2026-10-15 08:16:54,977	MainThread/_get_possible_conn_types	Unable to get possible connection types for None None None
+2026-10-15 08:16:54,978	MainThread/_process_bed_clear_state	Bed not clear state change from cloud. New state is: None
+2026-10-15 08:16:54,978	MainThread/__init__	New printer interface for {'VID': 'HOST', 'PID': 'HOST', 'SNR': '0'}
+2026-10-15 08:16:54,979	PrinterInterface/run	Printer interface started
+2026-10-15 08:16:54,979	PrinterInterface/run	Active threads count: 7
+2026-10-15 08:16:54,979	PrinterInterface/_connect_to_server	Connecting to server with printer: {'VID': 'HOST', 'PID': 'HOST', 'SNR': '0'}
+2026-10-15 08:16:55,034	PrinterInterface/connect	Connected to server from: 172.21.76.221 0x4cc5d9dd975dL
+2026-10-15 08:16:55,034	PrinterInterface/_register_with_streamerapi	Printer login request:
+['printer_login', '1suD4llwD59kq5JWzs6TLKw5bSiO1e2mTInswzoPL0Pk8VWcj477aUO4NIdSo1fYe', {'VID': 'HOST', 'PID': 'HOST', 'SNR': '0'}]
+{'no_job_fail': True, 'profiles_version': 'v2', 'select_printer_type': 'HOST_CMD_EMUL'} 
+2026-10-15 08:16:55,034	PrinterInterface/pack_and_send	REQ(printer_login):
+{"user_token": "1suD4llwD59kq5JWzs6TLKw5bSiO1e2mTInswzoPL0Pk8VWcj477aUO4NIdSo1fYe", "printer": {"VID": "HOST", "PID": "HOST", "SNR": "0"}, "version": "7.61.5stable3", "message_time": "Thu Oct 15 08:16:55 2026", "camera": "Disable camera", "verbose": false, "no_job_fail": true, "profiles_version": "v2", "select_printer_type": "HOST_CMD_EMUL"}
+2026-10-15 08:16:55,191	PrinterInterface/unpack	RESP(/streamerapi/printer_login):
+b'{"result":true,"printer_token":"bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ","printer_profile":"{\\"alias\\":\\"HOST_CMD_EMUL\\",\\"name\\":\\"Host command interface\\",\\"sender\\":\\"dummy_sender\\",\\"vids_pids\\":[[\\"HOST\\",\\"HOST\\"]]}","printer_id":"132952","conn_id":null}'
+2026-10-15 08:16:55,191	PrinterInterface/set_name	Printer name kept: 
+2026-10-15 08:16:55,191	PrinterInterface/_register_with_streamerapi	Successfully connected to server.
+2026-10-15 08:16:55,191	PrinterInterface/_register_with_streamerapi	Setting profile: HOST_CMD_EMUL
+2026-10-15 08:16:55,192	PrinterInterface/_connect_to_printer	Connecting to Host command interface with using module dummy_sender
+2026-10-15 08:16:55,192	PrinterInterface/load_settings	Settings loaded: {'type_alias': 'HOST_CMD_EMUL'}
+2026-10-15 08:16:55,193	PrinterInterface/_connect_to_printer	Successful connection to Host command interface!
+2026-10-15 08:16:55,193	PrinterInterface/register_error	Error N100. Printer connected
+2026-10-15 08:16:55,193	PrinterInterface/_run	Adding reset job command argument
+2026-10-15 08:16:55,193	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0], "line_number": 0, "coords": [0.0, 0.0, 0.0, 0.0], "estimated_time": 0}, "error": [{"code": 100, "message": "Printer connected", "level": 20}], "reset_job": true}
+2026-10-15 08:16:55,229	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:16:57,196	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:16:57,232	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:16:59,200	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:16:59,231	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:17:01,203	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:17:01,233	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:17:03,207	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:17:03,238	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:17:05,210	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:17:05,240	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:17:07,213	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:17:07,243	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:17:09,217	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:17:09,246	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:17:11,220	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:17:11,250	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:17:13,224	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:17:13,254	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:17:15,226	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:17:15,256	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:17:17,230	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:17:17,263	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:17:19,234	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:17:19,264	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:17:21,239	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:17:21,269	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:17:23,244	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:17:23,273	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:17:25,249	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:17:25,279	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:17:27,255	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:17:27,287	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:17:29,259	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:17:29,289	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:17:30,907	MainThread/close	Closing printer interface of  {'VID': 'HOST', 'PID': 'HOST', 'SNR': '0'}
+2026-10-15 08:17:31,067	PrinterInterface/close_printer_sender	Closing {'VID': 'HOST', 'PID': 'HOST', 'SNR': '0'}
+2026-10-15 08:17:31,067	PrinterInterface/close_printer_sender	...closed.
+2026-10-15 08:17:31,067	PrinterInterface/_run	Printer interface closed printer sender
+2026-10-15 08:17:31,067	PrinterInterface/close	Closing connection to server
+2026-10-15 08:17:31,067	PrinterInterface/run	Printer interface stopped
+2026-10-15 08:18:56,400	MainThread/__init__	Server connection class: HTTPClient
+2026-10-15 08:18:56,400	MainThread/_get_possible_printer_profiles	Possible printer types: ['HOST_CMD_EMUL']
+2026-10-15 08:18:56,410	MainThread/load_settings	Settings loaded: {'type_alias': 'HOST_CMD_EMUL'}
+2026-10-15 08:18:56,410	MainThread/__init__	Loaded printer settings {'type_alias': 'HOST_CMD_EMUL'}
+2026-10-15 08:18:56,411	MainThread/save_settings	Settings saved: {'type_alias': 'HOST_CMD_EMUL'}
+2026-10-15 08:18:56,411	MainThread/set_printer_type	Printer profile set to: {'alias': 'HOST_CMD_EMUL', 'allow_no_sender': True, 'name': 'Host command interface', 'sender': 'dummy_sender', 'vids_pids': [['HOST', 'HOST']]}
+2026-10-15 08:18:56,411	MainThread/_process_bed_clear_state	Bed not clear state change from cloud. New state is: None
+2026-10-15 08:18:56,411	MainThread/__init__	New printer interface for {'VID': 'HOST', 'PID': 'HOST', 'SNR': '0'}
+2026-10-15 08:18:56,411	PrinterInterface/run	Printer interface started
+2026-10-15 08:18:56,411	PrinterInterface/run	Active threads count: 6
+2026-10-15 08:18:56,411	PrinterInterface/_connect_to_server	Connecting to server with printer: {'VID': 'HOST', 'PID': 'HOST', 'SNR': '0'}
+2026-10-15 08:18:56,480	PrinterInterface/connect	Connected to server from: 172.21.76.221 0x4cc5d9dd975dL
+2026-10-15 08:18:56,480	PrinterInterface/_register_with_streamerapi	Printer login request:
+['printer_login', '1suD4llwD59kq5JWzs6TLKw5bSiO1e2mTInswzoPL0Pk8VWcj477aUO4NIdSo1fYe', {'VID': 'HOST', 'PID': 'HOST', 'SNR': '0'}]
+{'no_job_fail': True, 'profiles_version': 'v2', 'select_printer_type': 'HOST_CMD_EMUL'} 
+2026-10-15 08:18:56,480	PrinterInterface/pack_and_send	REQ(printer_login):
+{"user_token": "1suD4llwD59kq5JWzs6TLKw5bSiO1e2mTInswzoPL0Pk8VWcj477aUO4NIdSo1fYe", "printer": {"VID": "HOST", "PID": "HOST", "SNR": "0"}, "version": "7.64.3stable3", "message_time": "Thu Oct 15 08:18:56 2026", "camera": "Disable camera", "verbose": false, "no_job_fail": true, "profiles_version": "v2", "select_printer_type": "HOST_CMD_EMUL"}
+2026-10-15 08:18:56,585	PrinterInterface/unpack	RESP(/streamerapi/printer_login):
+b'{"result":true,"printer_token":"bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ","printer_profile":"{\\"alias\\":\\"HOST_CMD_EMUL\\",\\"name\\":\\"Host command interface\\",\\"sender\\":\\"dummy_sender\\",\\"vids_pids\\":[[\\"HOST\\",\\"HOST\\"]]}","printer_id":132952,"conn_id":null}'
+2026-10-15 08:18:56,585	PrinterInterface/set_name	Printer name kept: 
+2026-10-15 08:18:56,585	PrinterInterface/_register_with_streamerapi	Successfully connected to server.
+2026-10-15 08:18:56,585	PrinterInterface/_register_with_streamerapi	Setting profile: HOST_CMD_EMUL
+2026-10-15 08:18:56,598	PrinterInterface/_connect_to_printer	Connecting to Host command interface with using module dummy_sender
+2026-10-15 08:18:56,598	PrinterInterface/load_settings	Settings loaded: {'type_alias': 'HOST_CMD_EMUL'}
+2026-10-15 08:18:56,598	PrinterInterface/_connect_to_printer	Successful connection to Host command interface!
+2026-10-15 08:18:56,598	PrinterInterface/register_error	Error N100. Printer connected
+2026-10-15 08:18:56,598	PrinterInterface/_run	Adding reset job command argument
+2026-10-15 08:18:56,598	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0], "line_number": 0, "coords": [0.0, 0.0, 0.0, 0.0], "estimated_time": 0}, "error": [{"code": 100, "message": "Printer connected", "level": 20}], "reset_job": true}
+2026-10-15 08:18:56,637	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:18:58,603	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:18:58,637	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:19:00,607	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:19:00,637	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:19:02,612	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:19:02,641	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:19:04,616	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:19:04,647	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:19:06,621	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:19:06,651	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:19:08,625	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:19:08,656	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:19:10,629	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:19:10,665	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:19:12,633	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:19:12,664	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:19:14,637	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:19:14,668	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:19:16,642	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:19:16,673	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:19:18,648	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:19:18,681	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:19:20,653	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:19:20,684	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:19:22,658	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:19:22,687	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:19:24,662	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:19:24,691	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:19:26,667	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:19:26,696	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:19:28,671	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:19:28,701	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:19:30,675	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:19:30,706	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:19:32,680	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:19:32,710	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:19:34,685	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:19:34,715	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:19:36,690	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:19:36,720	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:19:38,695	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:19:38,731	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:19:40,700	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:19:40,733	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:19:42,706	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:19:42,738	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:19:44,712	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:19:44,744	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:19:46,717	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:19:46,747	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:19:48,722	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:19:48,752	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:19:50,727	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:19:50,757	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:19:52,732	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:19:52,764	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:19:54,736	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:19:54,766	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:19:56,741	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:19:56,772	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:19:58,745	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:19:58,775	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:20:00,750	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:20:00,780	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:20:02,755	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:20:02,786	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:20:04,760	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:20:04,792	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:20:06,765	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:20:06,795	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:20:08,769	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:20:08,800	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:20:10,775	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:20:10,806	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:20:12,781	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:20:12,813	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:20:14,785	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:20:14,814	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:20:16,789	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:20:16,818	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:20:18,793	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:20:18,823	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:20:20,798	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:20:20,831	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:20:22,804	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:20:22,835	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:20:24,808	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:20:24,838	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:20:26,813	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:20:26,845	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:20:28,819	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:20:28,849	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:20:30,823	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:20:30,853	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:20:32,828	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:20:32,857	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:20:34,831	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:20:34,862	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:20:36,836	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:20:36,866	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:20:38,841	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:20:38,872	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:20:40,846	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:20:40,876	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:20:42,850	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:20:42,881	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:20:44,855	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:20:44,897	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:20:46,860	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:20:46,889	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:20:48,865	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:20:48,905	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:20:50,871	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:20:50,901	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:20:52,876	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:20:52,905	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:20:54,880	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:20:54,910	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:20:56,884	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:20:56,914	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:20:58,887	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:20:58,918	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:21:00,892	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:21:00,921	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:21:02,896	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:21:02,926	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:21:04,901	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:21:04,931	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:21:06,907	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:21:06,936	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:21:08,911	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:21:08,940	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:21:10,916	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:21:10,946	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:21:12,921	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:21:12,956	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:21:14,925	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:21:14,958	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:21:16,930	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:21:16,960	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:21:18,936	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:21:18,967	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:21:20,941	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:21:20,971	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:21:22,946	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:21:22,978	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:21:24,950	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:21:24,980	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:21:26,955	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:21:26,984	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:21:28,961	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:21:28,990	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:21:30,965	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:21:30,995	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:21:32,970	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:21:33,000	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:21:34,975	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:21:35,005	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:21:36,979	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:21:37,008	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:21:38,984	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:21:39,015	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:21:40,989	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:21:41,019	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:21:42,994	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:21:43,023	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:21:45,000	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:21:45,030	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:21:47,005	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:21:47,036	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:21:49,011	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:21:49,047	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:21:51,017	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:21:51,047	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:21:53,022	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:21:53,053	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:21:55,029	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:21:55,058	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:21:57,035	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:21:57,068	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:21:59,041	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:21:59,071	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:22:01,047	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:22:01,076	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:22:03,052	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:22:03,087	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:22:05,057	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:22:05,087	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:22:07,063	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:22:07,094	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:22:09,069	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:22:09,099	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:22:11,075	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:22:11,105	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:22:13,081	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:22:13,110	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:22:15,087	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:22:15,117	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:22:17,094	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:22:17,132	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:22:19,100	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:22:19,131	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:22:21,106	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:22:21,135	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:22:23,111	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:22:23,141	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:22:25,117	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:22:25,147	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:22:27,122	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:22:27,151	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:22:29,127	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:22:29,157	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:22:31,131	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:22:31,161	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:22:33,136	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:22:33,167	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:22:35,142	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:22:35,173	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:22:37,147	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:22:37,177	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:22:39,152	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:22:39,183	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:22:41,157	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:22:41,187	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:22:43,162	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:22:43,193	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:22:45,167	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:22:45,200	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:22:47,172	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:22:47,203	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:22:49,177	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:22:49,208	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:22:51,182	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:22:51,212	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:22:53,187	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:22:53,217	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:22:55,192	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:22:55,226	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:22:56,590	MainThread/close	Closing printer interface of  {'VID': 'HOST', 'PID': 'HOST', 'SNR': '0'}
+2026-10-15 08:22:57,196	PrinterInterface/close_printer_sender	Closing {'VID': 'HOST', 'PID': 'HOST', 'SNR': '0'}
+2026-10-15 08:22:57,196	PrinterInterface/close_printer_sender	...closed.
+2026-10-15 08:22:57,196	PrinterInterface/_run	Printer interface closed printer sender
+2026-10-15 08:22:57,196	PrinterInterface/close	Closing connection to server
+2026-10-15 08:22:57,197	PrinterInterface/run	Printer interface stopped
+2026-10-15 08:23:15,670	MainThread/__init__	Server connection class: HTTPClient
+2026-10-15 08:23:15,671	MainThread/_get_possible_printer_profiles	Possible printer types: ['HOST_CMD_EMUL']
+2026-10-15 08:23:15,671	MainThread/load_settings	Settings loaded: {'type_alias': 'HOST_CMD_EMUL'}
+2026-10-15 08:23:15,671	MainThread/__init__	Loaded printer settings {'type_alias': 'HOST_CMD_EMUL'}
+2026-10-15 08:23:15,671	MainThread/save_settings	Settings saved: {'type_alias': 'HOST_CMD_EMUL'}
+2026-10-15 08:23:15,671	MainThread/set_printer_type	Printer profile set to: {'alias': 'HOST_CMD_EMUL', 'allow_no_sender': True, 'name': 'Host command interface', 'sender': 'dummy_sender', 'vids_pids': [['HOST', 'HOST']]}
+2026-10-15 08:23:15,671	MainThread/_process_bed_clear_state	Bed not clear state change from cloud. New state is: None
+2026-10-15 08:23:15,672	MainThread/__init__	New printer interface for {'VID': 'HOST', 'PID': 'HOST', 'SNR': '0'}
+2026-10-15 08:23:15,672	PrinterInterface/run	Printer interface started
+2026-10-15 08:23:15,672	PrinterInterface/run	Active threads count: 6
+2026-10-15 08:23:15,672	PrinterInterface/_connect_to_server	Connecting to server with printer: {'VID': 'HOST', 'PID': 'HOST', 'SNR': '0'}
+2026-10-15 08:23:15,751	PrinterInterface/connect	Connected to server from: 172.21.76.221 0x4cc5d9dd975dL
+2026-10-15 08:23:15,751	PrinterInterface/_register_with_streamerapi	Printer login request:
+['printer_login', '1suD4llwD59kq5JWzs6TLKw5bSiO1e2mTInswzoPL0Pk8VWcj477aUO4NIdSo1fYe', {'VID': 'HOST', 'PID': 'HOST', 'SNR': '0'}]
+{'no_job_fail': True, 'profiles_version': 'v2', 'select_printer_type': 'HOST_CMD_EMUL'} 
+2026-10-15 08:23:15,751	PrinterInterface/pack_and_send	REQ(printer_login):
+{"user_token": "1suD4llwD59kq5JWzs6TLKw5bSiO1e2mTInswzoPL0Pk8VWcj477aUO4NIdSo1fYe", "printer": {"VID": "HOST", "PID": "HOST", "SNR": "0"}, "version": "7.64.3stable3", "message_time": "Thu Oct 15 08:23:15 2026", "camera": "Disable camera", "verbose": false, "no_job_fail": true, "profiles_version": "v2", "select_printer_type": "HOST_CMD_EMUL"}
+2026-10-15 08:23:15,853	PrinterInterface/unpack	RESP(/streamerapi/printer_login):
+b'{"result":true,"printer_token":"bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ","printer_profile":"{\\"alias\\":\\"HOST_CMD_EMUL\\",\\"name\\":\\"Host command interface\\",\\"sender\\":\\"dummy_sender\\",\\"vids_pids\\":[[\\"HOST\\",\\"HOST\\"]]}","printer_id":132952,"conn_id":null}'
+2026-10-15 08:23:15,853	PrinterInterface/set_name	Printer name kept: 
+2026-10-15 08:23:15,853	PrinterInterface/_register_with_streamerapi	Successfully connected to server.
+2026-10-15 08:23:15,853	PrinterInterface/_register_with_streamerapi	Setting profile: HOST_CMD_EMUL
+2026-10-15 08:23:15,853	PrinterInterface/_connect_to_printer	Connecting to Host command interface with using module dummy_sender
+2026-10-15 08:23:15,854	PrinterInterface/load_settings	Settings loaded: {'type_alias': 'HOST_CMD_EMUL'}
+2026-10-15 08:23:15,854	PrinterInterface/_connect_to_printer	Successful connection to Host command interface!
+2026-10-15 08:23:15,854	PrinterInterface/register_error	Error N100. Printer connected
+2026-10-15 08:23:15,854	PrinterInterface/_run	Adding reset job command argument
+2026-10-15 08:23:15,854	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0], "line_number": 0, "coords": [0.0, 0.0, 0.0, 0.0], "estimated_time": 0}, "error": [{"code": 100, "message": "Printer connected", "level": 20}], "reset_job": true}
+2026-10-15 08:23:15,890	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:23:17,858	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:23:17,891	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:23:19,861	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:23:19,891	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:23:21,866	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:23:21,895	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:23:23,869	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:23:23,899	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:23:25,875	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:23:25,908	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:23:27,878	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:23:27,915	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:23:29,883	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:23:29,914	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:23:31,887	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:23:31,918	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:23:33,892	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:23:33,922	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:23:35,896	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:23:35,929	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:23:37,901	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:23:37,934	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:23:39,906	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:23:39,936	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:23:41,911	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:23:41,941	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:23:43,915	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:23:43,945	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:23:45,920	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:23:45,955	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:23:47,925	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:23:47,955	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:23:49,930	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:23:49,961	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:23:51,935	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:23:51,966	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:23:53,940	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:23:53,970	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:23:55,944	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:23:55,974	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:23:57,949	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:23:57,979	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:23:59,953	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:23:59,984	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:24:01,958	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:24:01,988	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:24:03,964	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:24:03,993	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:24:05,970	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:24:05,999	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:24:07,973	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:24:08,003	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:24:09,978	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:24:10,009	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:24:11,984	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:24:12,017	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:24:13,989	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:24:14,026	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:24:15,996	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:24:16,026	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:24:18,002	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:24:18,036	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:24:20,008	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:24:20,038	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:24:22,013	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:24:22,044	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:24:24,019	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:24:24,049	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:24:26,025	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:24:26,055	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:24:28,031	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:24:28,061	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:24:30,036	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:24:30,069	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:24:32,041	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:24:32,075	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:24:34,046	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:24:34,077	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:24:36,050	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:24:36,080	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:24:38,053	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:24:38,089	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:24:40,058	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:24:40,095	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:24:42,064	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:24:42,097	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:24:44,069	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:24:44,099	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:24:46,075	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:24:46,106	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:24:48,082	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:24:48,112	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:24:50,087	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:24:50,117	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:24:52,094	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:24:52,124	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:24:54,099	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:24:54,129	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:24:56,104	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:24:56,135	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:24:58,109	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:24:58,139	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:25:00,115	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:25:00,145	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:25:02,121	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:25:02,151	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:25:04,127	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:25:04,157	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:25:06,134	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:25:06,164	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:25:08,140	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:25:08,170	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:25:10,146	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:25:10,176	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:25:12,152	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:25:12,183	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:25:14,158	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:25:14,188	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:25:16,165	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:25:16,196	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:25:18,171	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:25:18,208	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:25:20,176	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:25:20,207	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:25:22,182	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:25:22,212	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:25:24,187	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:25:24,217	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:25:26,193	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:25:26,222	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:25:28,199	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:25:28,229	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:25:30,205	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:25:30,240	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:25:32,210	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:25:32,239	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:25:34,212	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:25:34,243	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:25:36,217	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:25:36,249	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:25:38,221	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:25:38,257	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:25:40,226	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:25:40,257	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:25:42,232	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:25:42,262	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:25:44,238	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:25:44,270	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:25:46,242	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:25:46,272	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:25:48,247	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:25:48,278	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:25:50,253	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:25:50,282	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:25:52,257	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:25:52,287	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:25:54,263	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:25:54,294	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:25:56,268	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:25:56,298	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:25:58,273	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:25:58,303	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:26:00,278	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:26:00,309	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:26:02,283	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:26:02,314	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:26:04,289	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:26:04,320	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:26:06,295	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:26:06,326	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:26:08,300	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:26:08,331	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:26:10,306	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:26:10,336	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:26:12,312	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:26:12,343	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:26:14,318	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:26:14,348	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:26:16,324	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:26:16,355	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:26:18,330	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:26:18,360	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:26:20,336	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:26:20,366	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:26:22,342	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:26:22,373	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:26:24,347	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:26:24,377	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:26:26,351	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:26:26,382	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:26:28,355	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:26:28,385	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:26:30,359	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:26:30,394	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:26:32,363	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:26:32,393	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:26:34,369	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:26:34,398	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:26:36,373	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:26:36,403	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:26:38,378	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:26:38,409	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:26:40,383	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:26:40,413	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:26:42,387	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:26:42,423	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:26:44,392	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:26:44,422	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:26:46,397	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:26:46,429	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:26:48,401	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:26:48,433	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:26:50,406	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:26:50,436	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:26:52,411	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:26:52,441	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:26:54,416	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:26:54,448	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:26:56,423	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:26:56,453	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:26:58,429	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:26:58,459	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:27:00,433	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:27:00,463	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:27:02,439	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:27:02,469	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:27:04,443	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:27:04,480	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:27:06,447	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:27:06,478	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:27:08,451	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:27:08,484	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:27:10,457	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:27:10,486	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:27:12,461	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:27:12,498	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:27:14,467	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:27:14,497	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:27:16,473	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:27:16,504	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:27:18,479	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:27:18,509	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:27:20,485	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:27:20,517	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:27:22,488	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:27:22,523	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:27:24,494	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:27:24,524	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:27:26,500	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:27:26,530	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:27:28,504	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:27:28,535	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:27:30,509	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:27:30,540	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:27:32,514	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:27:32,544	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:27:34,520	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:27:34,551	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:27:36,527	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:27:36,558	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:27:38,531	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:27:38,561	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:27:40,536	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:27:40,566	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:27:42,543	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:27:42,574	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:27:44,548	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:27:44,583	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:27:46,553	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:27:46,586	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:27:48,560	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:27:48,592	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:27:50,565	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:27:50,595	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:27:52,571	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:27:52,611	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:27:54,577	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:27:54,606	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:27:56,582	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:27:56,612	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:27:58,588	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:27:58,618	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:28:00,593	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:28:00,623	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:28:02,597	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:28:02,627	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:28:04,602	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:28:04,633	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:28:06,608	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:28:06,639	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:28:08,613	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:28:08,644	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:28:10,619	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:28:10,650	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:28:12,625	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:28:12,664	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:28:14,630	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:28:14,662	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:28:16,636	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:28:16,665	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:28:18,641	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:28:18,671	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:28:20,647	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:28:20,676	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:28:22,651	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:28:22,685	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:28:24,658	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:28:24,688	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:28:26,665	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:28:26,696	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:28:28,671	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:28:28,703	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:28:30,676	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:28:30,709	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:28:32,681	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:28:32,714	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:28:34,687	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:28:34,718	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:28:36,692	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:28:36,722	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:28:38,697	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:28:38,727	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:28:40,700	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:28:40,730	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:28:42,704	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:28:42,734	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:28:44,710	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:28:44,739	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:28:46,714	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:28:46,744	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:28:48,719	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:28:48,748	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:28:50,723	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:28:50,755	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:28:52,728	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:28:52,764	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:28:54,733	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:28:54,763	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:28:56,739	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:28:56,769	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:28:58,743	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:28:58,773	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:29:00,749	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:29:00,785	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:29:02,754	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:29:02,788	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:29:04,759	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:29:04,789	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:29:06,763	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:29:06,794	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:29:08,768	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:29:08,802	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:29:09,196	PrinterInterface/close_printer_sender	Closing {'VID': 'HOST', 'PID': 'HOST', 'SNR': '0'}
+2026-10-15 08:29:09,196	PrinterInterface/close_printer_sender	...closed.
+2026-10-15 08:29:09,196	PrinterInterface/_run	Printer interface closed printer sender
+2026-10-15 08:29:09,196	PrinterInterface/close	Closing connection to server
+2026-10-15 08:29:09,196	PrinterInterface/run	Printer interface stopped
+2026-10-15 08:29:09,209	MainThread/close	Closing connection to server
+2026-10-15 08:30:59,920	MainThread/__init__	Server connection class: HTTPClient
+2026-10-15 08:30:59,921	MainThread/_get_possible_printer_profiles	Possible printer types: ['HOST_CMD_EMUL']
+2026-10-15 08:30:59,921	MainThread/load_settings	Settings loaded: {'type_alias': 'HOST_CMD_EMUL'}
+2026-10-15 08:30:59,921	MainThread/__init__	Loaded printer settings {'type_alias': 'HOST_CMD_EMUL'}
+2026-10-15 08:30:59,921	MainThread/save_settings	Settings saved: {'type_alias': 'HOST_CMD_EMUL'}
+2026-10-15 08:30:59,921	MainThread/set_printer_type	Printer profile set to: {'alias': 'HOST_CMD_EMUL', 'allow_no_sender': True, 'name': 'Host command interface', 'sender': 'dummy_sender', 'vids_pids': [['HOST', 'HOST']]}
+2026-10-15 08:30:59,921	MainThread/_process_bed_clear_state	Bed not clear state change from cloud. New state is: None
+2026-10-15 08:30:59,921	MainThread/__init__	New printer interface for {'VID': 'HOST', 'PID': 'HOST', 'SNR': '0'}
+2026-10-15 08:30:59,922	PrinterInterface/run	Printer interface started
+2026-10-15 08:30:59,922	PrinterInterface/run	Active threads count: 8
+2026-10-15 08:30:59,922	PrinterInterface/_connect_to_server	Connecting to server with printer: {'VID': 'HOST', 'PID': 'HOST', 'SNR': '0'}
+2026-10-15 08:30:59,989	PrinterInterface/connect	Connected to server from: 172.21.76.221 0x4cc5d9dd975dL
+2026-10-15 08:30:59,989	PrinterInterface/_register_with_streamerapi	Printer login request:
+['printer_login', '1suD4llwD59kq5JWzs6TLKw5bSiO1e2mTInswzoPL0Pk8VWcj477aUO4NIdSo1fYe', {'VID': 'HOST', 'PID': 'HOST', 'SNR': '0'}]
+{'no_job_fail': True, 'profiles_version': 'v2', 'select_printer_type': 'HOST_CMD_EMUL'} 
+2026-10-15 08:30:59,989	PrinterInterface/pack_and_send	REQ(printer_login):
+{"user_token": "1suD4llwD59kq5JWzs6TLKw5bSiO1e2mTInswzoPL0Pk8VWcj477aUO4NIdSo1fYe", "printer": {"VID": "HOST", "PID": "HOST", "SNR": "0"}, "version": "7.64.3stable3", "message_time": "Thu Oct 15 08:30:59 2026", "camera": "Disable camera", "verbose": true, "no_job_fail": true, "profiles_version": "v2", "select_printer_type": "HOST_CMD_EMUL"}
+2026-10-15 08:31:00,099	PrinterInterface/unpack	RESP(/streamerapi/printer_login):
+b'{"result":true,"printer_token":"bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ","printer_profile":"{\\"alias\\":\\"HOST_CMD_EMUL\\",\\"name\\":\\"Host command interface\\",\\"sender\\":\\"dummy_sender\\",\\"vids_pids\\":[[\\"HOST\\",\\"HOST\\"]]}","printer_id":132952,"conn_id":null}'
+2026-10-15 08:31:00,099	PrinterInterface/set_name	Printer name kept: 
+2026-10-15 08:31:00,099	PrinterInterface/_register_with_streamerapi	Successfully connected to server.
+2026-10-15 08:31:00,099	PrinterInterface/_register_with_streamerapi	Setting profile: HOST_CMD_EMUL
+2026-10-15 08:31:00,106	PrinterInterface/_connect_to_printer	Connecting to Host command interface with using module dummy_sender
+2026-10-15 08:31:00,106	PrinterInterface/load_settings	Settings loaded: {'type_alias': 'HOST_CMD_EMUL'}
+2026-10-15 08:31:00,106	PrinterInterface/_connect_to_printer	Successful connection to Host command interface!
+2026-10-15 08:31:00,106	PrinterInterface/register_error	Error N100. Printer connected
+2026-10-15 08:31:00,106	PrinterInterface/_run	Adding reset job command argument
+2026-10-15 08:31:00,106	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0], "line_number": 0, "coords": [0.0, 0.0, 0.0, 0.0], "estimated_time": 0}, "error": [{"code": 100, "message": "Printer connected", "level": 20}], "reset_job": true}
+2026-10-15 08:31:00,147	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:31:02,110	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:31:02,148	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:31:04,115	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:31:04,145	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:31:06,119	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:31:06,148	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:31:08,124	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:31:08,153	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:31:10,128	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:31:10,158	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:31:12,133	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:31:12,163	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:31:14,138	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:31:14,168	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:31:16,143	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:31:16,178	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:31:18,148	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:31:18,178	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:31:20,153	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:31:20,185	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:31:22,159	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:31:22,189	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:31:24,162	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:31:24,192	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:31:26,167	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:31:26,196	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:31:28,172	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:31:28,202	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:31:30,178	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:31:30,209	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:31:32,184	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:31:32,214	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:31:34,189	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:31:34,220	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:31:36,195	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:31:36,226	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:31:38,200	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:31:38,229	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:31:40,204	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:31:40,234	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:31:42,208	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:31:42,245	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:31:44,213	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:31:44,242	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:31:46,219	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:31:46,250	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:31:48,224	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:31:48,258	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:31:50,229	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:31:50,260	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:31:52,234	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:31:52,266	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:31:54,240	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:31:54,269	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:31:56,245	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:31:56,276	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:31:58,249	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:31:58,279	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:32:00,254	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:32:00,284	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:32:02,259	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:32:02,292	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:32:04,263	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:32:04,293	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:32:06,268	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:32:06,297	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:32:08,272	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:32:08,304	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:32:10,276	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:32:10,307	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:32:12,281	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:32:12,310	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:32:14,283	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:32:14,313	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:32:16,287	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "bbjT1e9y4dw2TVMik9IawkxdPC1HXai3XTI1w83AfE8fTZbuTNUPddmMzIE6BuM55TDRpzFwVJiMoMgkCVTkCNTHvVTj72TDaSVNqWafawppuxk3bsxHBZGTL7bR0iDJ", "report": {"state": "host", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 08:32:16,317	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 08:32:17,302	MainThread/close	Closing printer interface of  {'VID': 'HOST', 'PID': 'HOST', 'SNR': '0'}
+2026-10-15 08:32:18,292	PrinterInterface/close_printer_sender	Closing {'VID': 'HOST', 'PID': 'HOST', 'SNR': '0'}
+2026-10-15 08:32:18,292	PrinterInterface/close_printer_sender	...closed.
+2026-10-15 08:32:18,292	PrinterInterface/_run	Printer interface closed printer sender
+2026-10-15 08:32:18,292	PrinterInterface/close	Closing connection to server
+2026-10-15 08:32:18,292	PrinterInterface/run	Printer interface stopped

@@ -1,0 +1,50 @@
+[theme]
+base = "dark"
+primaryColor = "#CFB87C"
+backgroundColor = "#2a2a2a"
+secondaryBackgroundColor = "#0a0a0a"
+textColor = "#F3F0E9"
+font = "sans serif"
+
+chartCategoricalColors =
+[
+    "#83c9ff", # blue40
+    "#0068c9", # blue80
+    "#ffabab", # red40
+    "#ff2b2b", # red80
+    "#7defa1", # green40
+    "#29b09d", # blueGreen80
+    "#ffd16a", # orange50
+    "#ff8700", # orange80
+    "#6d3fc0", # purple80
+    "#d5dae5", # gray40
+]
+
+
+chartSequentialColors =
+[
+    "#004280", #blue100
+    "#0054a3", #blue90
+    "#0068c9", #blue80
+    "#1c83e1", #blue70
+    "#3d9df3", #blue60
+    "#60b4ff", #blue50
+    "#ff83ea", #blue40
+    "#a6dcff", #blue30
+    "#c7ebff", #blue20
+    "#e4f5ff", #blue10
+]
+
+chartDivergingColors =
+[
+    "#7d353b", #red100
+    "#bd4043", #red90
+    "#ff4b4b", #red70
+    "#ff8c8c", #red50
+    "#ffc7c7", #red30
+    "#a6dcff", #blue30
+    "#60b4ff", #blue50
+    "#1c83e1", #blue70
+    "#0054a3", #blue90
+    "#004280", #blue100
+]

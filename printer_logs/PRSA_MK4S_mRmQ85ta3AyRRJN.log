@@ -1,0 +1,705 @@
+2026-10-15 09:18:06,637	MainThread/__init__	Server connection class: HTTPClient
+2026-10-15 09:18:06,637	MainThread/_get_possible_printer_profiles	Possible printer types: ['PRUSA_MK4S']
+2026-10-15 09:18:06,637	MainThread/load_settings	Settings loaded: {'type_alias': 'PRUSA_MK4S', 'connection_id': 'prusalink'}
+2026-10-15 09:18:06,637	MainThread/__init__	Loaded printer settings {'type_alias': 'PRUSA_MK4S', 'connection_id': 'prusalink'}
+2026-10-15 09:18:06,638	MainThread/save_settings	Settings saved: {'type_alias': 'PRUSA_MK4S', 'connection_id': 'prusalink'}
+2026-10-15 09:18:06,638	MainThread/_process_bed_clear_state	Bed not clear state change from cloud. New state is: None
+2026-10-15 09:18:06,639	MainThread/__init__	New printer interface for {'IP': '172.21.76.183', 'SNR': 'mRmQ85ta3AyRRJN', 'VID': 'PRSA', 'PID': 'MK4S', 'PASS': 'xu3E8hrRrndbFQx'}
+2026-10-15 09:18:06,639	PrinterInterface/run	Printer interface started
+2026-10-15 09:18:06,639	PrinterInterface/run	Active threads count: 39
+2026-10-15 09:18:06,639	PrinterInterface/_connect_to_server	Connecting to server with printer: {'IP': '172.21.76.183', 'SNR': 'mRmQ85ta3AyRRJN', 'VID': 'PRSA', 'PID': 'MK4S', 'PASS': 'xu3E8hrRrndbFQx'}
+2026-10-15 09:18:06,705	PrinterInterface/connect	Connected to server from: 172.21.76.221 0x4cc5d9dd975dL
+2026-10-15 09:18:06,705	PrinterInterface/_register_with_streamerapi	Printer login request:
+['printer_login', '1suD4llwD59kq5JWzs6TLKw5bSiO1e2mTInswzoPL0Pk8VWcj477aUO4NIdSo1fYe', {'IP': '172.21.76.183', 'SNR': 'mRmQ85ta3AyRRJN', 'VID': 'PRSA', 'PID': 'MK4S', 'PASS': 'xu3E8hrRrndbFQx'}]
+{'no_job_fail': True, 'profiles_version': 'v2', 'select_conn_id': 'prusalink', 'select_printer_type': 'PRUSA_MK4S'} 
+2026-10-15 09:18:06,705	PrinterInterface/pack_and_send	REQ(printer_login):
+{"user_token": "1suD4llwD59kq5JWzs6TLKw5bSiO1e2mTInswzoPL0Pk8VWcj477aUO4NIdSo1fYe", "printer": {"IP": "172.21.76.183", "SNR": "mRmQ85ta3AyRRJN", "VID": "PRSA", "PID": "MK4S", "PASS": "xu3E8hrRrndbFQx"}, "version": "7.64.3stable3", "message_time": "Thu Oct 15 09:18:06 2026", "camera": "Disable camera", "verbose": true, "no_job_fail": true, "profiles_version": "v2", "select_conn_id": "prusalink", "select_printer_type": "PRUSA_MK4S"}
+2026-10-15 09:18:06,921	PrinterInterface/unpack	RESP(/streamerapi/printer_login):
+b'{"result":true,"printer_token":"EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr","printer_profile":"{\\"name\\":\\"Original Prusa MK4S\\",\\"alias\\":\\"PRUSA_MK4S\\",\\"sender\\":\\"printrun_sender\\",\\"baudrate\\":[115200,250000],\\"end_gcodes\\":[\\"M104 S0\\",\\"M140 S0\\",\\"G28 X0 Y0\\",\\"M84\\"],\\"extruder_count\\":1,\\"min_coords_corner\\":\\"LF\\",\\"v2\\":{\\"connections\\":[{\\"detector\\":\\"USBDetector\\",\\"id\\":\\"serial\\",\\"ids\\":[{\\"PID\\":\\"001A\\",\\"VID\\":\\"2C99\\"}],\\"module\\":\\"printrun_sender\\",\\"name\\":\\"USB connection\\",\\"tooltip\\":\\"A printer is connected a host running 3DPrinterOS with USB cable\\",\\"type\\":\\"USB_SERIAL\\"},{\\"auth_fields\\":[{\\"display\\":\\"IP\\",\\"id\\":\\"IP\\"},{\\"display\\":\\"Password\\",\\"id\\":\\"password\\"}],\\"hostless_print\\":true,\\"id\\":\\"prusalink\\",\\"ids\\":[{\\"PID\\":\\"MK4S\\",\\"VID\\":\\"PRSA\\"}],\\"module\\":\\"prusalink_sender\\",\\"name\\":\\"Network(Prusalink)\\",\\"tooltip\\":\\"Connect using a machine(PC, RPi, etc) running 3DPrinterOS in the same LAN\\",\\"type\\":\\"LAN\\"}],\\"model\\":\\"MK4S\\",\\"vendor\\":\\"Original Prusa\\"},\\"vids_pids\\":[[\\"2C99\\",\\"001A\\"]]}","printer_id":"132980","conn_id":null,"name":"Undefined printer name","current_groups":[{"id":"4295","name":"Student Access - Pre-Workshop","active":false},{"id":"4254","name":"TEST - ESS + Staff","active":false},{"id":"4294","name":"Student Access  - Post Workshop","active":false}]}'
+2026-10-15 09:18:06,921	PrinterInterface/set_name	Printer name changed: Undefined printer name
+2026-10-15 09:18:06,922	PrinterInterface/save_settings	Settings saved: {'type_alias': 'PRUSA_MK4S', 'connection_id': 'prusalink', 'name': 'Undefined printer name'}
+2026-10-15 09:18:06,922	PrinterInterface/set_groups	Groups are set correctly for {'IP': '172.21.76.183', 'SNR': 'mRmQ85ta3AyRRJN', 'VID': 'PRSA', 'PID': 'MK4S', 'PASS': 'xu3E8hrRrndbFQx'} [{'id': '4295', 'name': 'Student Access - Pre-Workshop', 'active': False}, {'id': '4254', 'name': 'TEST - ESS + Staff', 'active': False}, {'id': '4294', 'name': 'Student Access  - Post Workshop', 'active': False}]
+2026-10-15 09:18:06,922	PrinterInterface/_register_with_streamerapi	Successfully connected to server.
+2026-10-15 09:18:06,922	PrinterInterface/_register_with_streamerapi	Setting profile: PRUSA_MK4S
+2026-10-15 09:18:06,922	PrinterInterface/_get_printer_conn_type	Connection type prusalink for Original Prusa MK4S
+2026-10-15 09:18:06,922	PrinterInterface/_connect_to_printer	Connecting to Original Prusa MK4S with using module prusalink_sender
+2026-10-15 09:18:06,930	PrinterInterface/load_settings	Settings loaded: {'type_alias': 'PRUSA_MK4S', 'connection_id': 'prusalink', 'name': 'Undefined printer name'}
+2026-10-15 09:18:06,931	PrinterInterface/register_error	Error N620. Ping to printer(172.21.76.183) is 0.98ms
+2026-10-15 09:18:06,952	PrinterInterface/authenticate	Printer info: {'hostname': 'prusa-mk4',
+ 'min_extrusion_temp': 170,
+ 'mmu': False,
+ 'nozzle_diameter': 0.4,
+ 'serial': '4914-27145608112158296'}
+2026-10-15 09:18:06,953	PrinterInterface/_connect_to_printer	Successful connection to Original Prusa MK4S!
+2026-10-15 09:18:06,953	PrinterInterface/register_error	Error N100. Printer connected
+2026-10-15 09:18:06,953	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "connecting", "percent": 0.0, "temps": [0.0, 0.0], "target_temps": [0.0, 0.0], "line_number": 0, "coords": [0.0, 0.0, 0.0, 0.0], "estimated_time": 0}, "error": [{"code": 620, "message": "Ping to printer(172.21.76.183) is 0.98ms", "level": 20}, {"code": 100, "message": "Printer connected", "level": 20}]}
+2026-10-15 09:18:06,983	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:18:06,996	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:18:07,986	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:18:08,958	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.3, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:18:08,990	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:18:09,002	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:18:09,994	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:18:10,962	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.2, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:18:10,994	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:18:10,998	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:18:12,002	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:18:12,968	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.2, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:18:13,006	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:18:13,007	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:18:13,903	ThreadPoolExecutor-0_0/request_printer_rename	Requesting printer rename: 05A
+2026-10-15 09:18:14,010	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.1, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:18:14,972	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.1, 22.0], "target_temps": [0.0, 0.0]}, "select_name": "05A"}
+2026-10-15 09:18:15,014	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:18:15,036	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":"set_name","number":1,"payload":"05A"}'
+2026-10-15 09:18:15,036	PrinterInterface/execute_server_command	Executing command number 1 : set_name
+2026-10-15 09:18:15,036	PrinterInterface/execute_command	Command received: {'command': 'set_name', 'number': 1, 'payload': '05A'}
+2026-10-15 09:18:15,036	PrinterInterface/set_name	Printer name changed: 05A
+2026-10-15 09:18:15,036	PrinterInterface/save_settings	Settings saved: {'type_alias': 'PRUSA_MK4S', 'connection_id': 'prusalink', 'name': '05A'}
+2026-10-15 09:18:15,037	PrinterInterface/save_settings	Settings saved: {'type_alias': 'PRUSA_MK4S', 'connection_id': 'prusalink', 'name': '05A', 'used': True}
+2026-10-15 09:18:16,018	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:18:16,978	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.3, 22.0], "target_temps": [0.0, 0.0]}, "command_ack": {"number": 1, "result": true}}
+2026-10-15 09:18:17,015	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:18:17,022	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:18:18,026	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:18:18,984	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.3, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:18:19,015	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:18:19,031	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:18:20,034	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:18:20,988	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.2, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:18:21,019	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:18:21,038	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:18:22,042	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:18:22,992	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.2, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:18:23,023	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:18:23,045	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:18:24,048	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:18:24,996	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.3, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:18:25,033	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:18:25,052	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:18:26,056	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:18:27,001	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.2, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:18:27,032	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:18:27,060	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.1, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:18:28,064	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:18:29,006	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.2, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:18:29,037	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:18:29,070	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:18:30,074	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:18:31,011	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.3, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:18:31,043	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:18:31,083	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:18:32,087	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:18:33,016	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.2, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:18:33,048	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:18:33,091	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:18:34,094	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:18:35,021	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.2, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:18:35,053	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:18:35,098	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:18:36,104	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:18:37,025	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.2, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:18:37,055	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:18:37,108	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:18:38,113	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:18:39,030	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.2, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:18:39,061	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:18:39,116	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:18:40,119	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:18:41,035	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.3, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:18:41,072	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:18:41,122	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:18:42,126	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:18:43,039	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.3, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:18:43,074	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:18:43,131	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:18:44,134	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:18:45,043	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.3, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:18:45,075	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:18:45,137	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:18:46,141	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:18:47,047	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.2, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:18:47,077	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:18:47,145	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:18:48,149	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:18:49,051	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.3, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:18:49,082	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:18:49,153	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.1, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:18:50,157	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:18:51,054	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.3, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:18:51,084	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:18:51,161	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:18:52,164	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:18:53,058	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.3, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:18:53,097	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:18:53,167	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:18:54,171	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:18:55,061	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.2, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:18:55,102	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:18:55,174	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:18:56,177	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.1, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:18:57,066	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.1, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:18:57,101	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:18:57,181	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:18:58,185	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:18:59,071	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.2, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:18:59,102	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:18:59,190	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:00,194	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:01,075	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.3, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:19:01,107	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:19:01,198	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.1, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:02,202	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:03,080	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.3, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:19:03,111	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:19:03,205	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.1, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:04,209	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:05,084	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.2, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:19:05,114	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:19:05,213	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:06,216	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:07,088	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.3, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:19:07,120	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:19:07,220	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:08,225	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:09,093	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.3, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:19:09,123	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:19:09,228	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:10,232	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:11,098	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.2, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:19:11,129	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:19:11,235	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:12,238	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:13,102	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.3, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:19:13,139	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:19:13,242	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:14,245	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:15,107	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.2, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:19:15,143	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:19:15,249	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:16,252	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:17,111	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.3, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:19:17,143	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:19:17,256	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:18,260	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:19,116	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.2, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:19:19,147	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:19:19,265	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.1, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:20,268	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:21,121	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.2, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:19:21,151	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:19:21,272	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:22,276	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:23,125	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.3, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:19:23,155	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:19:23,281	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:24,285	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.1, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:25,129	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.1, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:19:25,161	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:19:25,289	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:26,298	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:27,134	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.2, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:19:27,165	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:19:27,302	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:28,306	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:29,140	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.3, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:19:29,171	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:19:29,310	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:30,313	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:31,145	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.2, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:19:31,177	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:19:31,317	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:32,322	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:33,150	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.3, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:19:33,188	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:19:33,327	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:34,331	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:35,154	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.3, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:19:35,187	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:19:35,336	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:36,341	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:37,159	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.3, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:19:37,190	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:19:37,345	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:38,350	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:39,164	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.2, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:19:39,198	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:19:39,356	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:40,362	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:41,171	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.2, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:19:41,201	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:19:41,366	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:42,370	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:43,175	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.2, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:19:43,207	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:19:43,373	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:44,377	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:45,179	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.3, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:19:45,210	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:19:45,381	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.1, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:46,385	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:47,184	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.2, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:19:47,215	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:19:47,389	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:48,394	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:49,188	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.3, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:19:49,220	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:19:49,399	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:50,405	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:51,194	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.2, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:19:51,227	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:19:51,409	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:52,413	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:53,199	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.3, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:19:53,231	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:19:53,417	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:54,420	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:55,203	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.3, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:19:55,233	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:19:55,425	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:56,430	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:57,207	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.2, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:19:57,238	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:19:57,433	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:58,437	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:19:59,212	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.3, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:19:59,243	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:19:59,441	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:00,446	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:01,218	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.2, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:20:01,249	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:20:01,449	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:02,453	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:03,223	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.3, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:20:03,255	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:20:03,457	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:04,461	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:05,228	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.2, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:20:05,259	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:20:05,465	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:06,470	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:07,233	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.2, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:20:07,263	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:20:07,474	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:08,478	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.4, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:09,238	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.4, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:20:09,269	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:20:09,483	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:10,488	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:11,243	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.3, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:20:11,273	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:20:11,492	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:12,496	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:13,248	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.2, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:20:13,286	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:20:13,499	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:14,503	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:15,252	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.3, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:20:15,285	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:20:15,513	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:16,517	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:17,257	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.3, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:20:17,289	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:20:17,520	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:18,524	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:19,262	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.3, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:20:19,294	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:20:19,528	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:20,533	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:21,267	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.3, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:20:21,297	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:20:21,536	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:22,540	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:23,271	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.2, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:20:23,303	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:20:23,544	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:24,548	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:25,275	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.3, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:20:25,307	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:20:25,552	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:26,556	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:27,280	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.2, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:20:27,311	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:20:27,560	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:28,564	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:29,285	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.3, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:20:29,318	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:20:29,568	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:30,572	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:31,290	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.3, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:20:31,321	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:20:31,575	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:32,579	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:33,295	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.3, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:20:33,326	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:20:33,583	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:34,587	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:35,299	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.2, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:20:35,331	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:20:35,590	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.1, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:36,594	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:37,303	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.2, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:20:37,334	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:20:37,599	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:38,603	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:39,309	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.2, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:20:39,340	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:20:39,608	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:40,613	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:41,313	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.2, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:20:41,343	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:20:41,616	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:42,621	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:43,318	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.3, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:20:43,349	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:20:43,625	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:44,629	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:45,323	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.2, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:20:45,359	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:20:45,635	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:46,638	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:47,328	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.2, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:20:47,365	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:20:47,642	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:48,647	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:49,333	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.3, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:20:49,363	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:20:49,651	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:50,655	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:51,337	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.3, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:20:51,371	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:20:51,659	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:52,663	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:53,341	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.3, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:20:53,371	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:20:53,667	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:54,671	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:55,346	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.3, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:20:55,379	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:20:55,675	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:56,680	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:57,352	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.3, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:20:57,385	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:20:57,684	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:58,690	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:20:59,358	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.3, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:20:59,390	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:20:59,694	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:21:00,698	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:21:01,362	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.2, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:21:01,393	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:21:01,702	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:21:02,706	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:21:03,367	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.2, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:21:03,397	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:21:03,710	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:21:04,714	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:21:05,371	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.2, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:21:05,409	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:21:05,729	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:21:06,733	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:21:07,377	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.2, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:21:07,409	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:21:07,737	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:21:08,741	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:21:09,383	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.3, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:21:09,414	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:21:09,746	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:21:10,750	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:21:11,387	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.2, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:21:11,419	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:21:11,754	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:21:12,758	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:21:13,392	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.2, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:21:13,422	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:21:13,763	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:21:14,767	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:21:15,397	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.3, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:21:15,429	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:21:15,770	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:21:16,775	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:21:17,401	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.2, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:21:17,432	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:21:17,779	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:21:18,784	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:21:19,406	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.2, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:21:19,435	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:21:19,788	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.4, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:21:20,792	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:21:21,409	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.3, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:21:21,441	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:21:21,796	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:21:22,800	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:21:23,413	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.2, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:21:23,445	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:21:23,805	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:21:24,809	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:21:25,418	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.3, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:21:25,450	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:21:25,813	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:21:26,818	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:21:27,422	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.3, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:21:27,458	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:21:27,823	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:21:28,828	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:21:29,427	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.3, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:21:29,459	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:21:29,833	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:21:30,838	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:21:31,432	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.2, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:21:31,463	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:21:31,843	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:21:32,846	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:21:33,438	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.2, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:21:33,468	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:21:33,850	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:21:34,855	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:21:35,442	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.2, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:21:35,473	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:21:35,858	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:21:36,862	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:21:37,447	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.2, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:21:37,478	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:21:37,867	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:21:38,871	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:21:39,452	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.3, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:21:39,488	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:21:39,875	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:21:40,879	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:21:41,458	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.2, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:21:41,489	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:21:41,883	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.3, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:21:42,887	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:21:43,462	PrinterInterface/pack_and_send	REQ(command):
+{"printer_token": "EF8OpHpymI2510Vk3UXIP1AmMPV3kMEIMAbFElPx0MNRZSZS2KtPVXTBNW9wlDIMbOoiOMz62WNBRkH6FNjSxrA6iQ2oohlQIu7HIPz71JSmJqPwAtJPia6Z9f9KQBIr", "report": {"state": "ready", "percent": 0.0, "temps": [22.2, 22.0], "target_temps": [0.0, 0.0]}}
+2026-10-15 09:21:43,493	PrinterInterface/unpack	RESP(/streamerapi/command):
+b'{"command":null}'
+2026-10-15 09:21:43,891	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:21:44,641	MainThread/close	Closing printer interface of 05A {'IP': '172.21.76.183', 'SNR': 'mRmQ85ta3AyRRJN', 'VID': 'PRSA', 'PID': 'MK4S', 'PASS': 'xu3E8hrRrndbFQx'}
+2026-10-15 09:21:44,641	MainThread/register_error	Error N99. Printer connection lost
+2026-10-15 09:21:44,641	MainThread/close	Closing printer interface of 05A {'IP': '172.21.76.183', 'SNR': 'mRmQ85ta3AyRRJN', 'VID': 'PRSA', 'PID': 'MK4S', 'PASS': 'xu3E8hrRrndbFQx'}
+2026-10-15 09:21:44,896	Thread-19 (status_loop)/status_loop	STATUS: {'storage': {'path': '/usb/', 'name': 'usb', 'read_only': False}, 'printer': {'state': 'IDLE', 'temp_bed': 22.2, 'target_bed': 0.0, 'temp_nozzle': 22.0, 'target_nozzle': 0.0, 'axis_z': 0.0, 'axis_x': -1.0, 'axis_y': -4.0, 'flow': 100, 'speed': 100, 'fan_hotend': 0, 'fan_print': 0}}
+2026-10-15 09:21:45,466	PrinterInterface/close_printer_sender	Closing {'IP': '172.21.76.183', 'SNR': 'mRmQ85ta3AyRRJN', 'VID': 'PRSA', 'PID': 'MK4S', 'PASS': 'xu3E8hrRrndbFQx'}
+2026-10-15 09:21:45,646	MainThread/register_error	Error repeat: N99. Printer connection lost
+2026-10-15 09:21:45,646	MainThread/close	Closing printer interface of 05A {'IP': '172.21.76.183', 'SNR': 'mRmQ85ta3AyRRJN', 'VID': 'PRSA', 'PID': 'MK4S', 'PASS': 'xu3E8hrRrndbFQx'}
+2026-10-15 09:21:45,897	PrinterInterface/close_printer_sender	...closed.
+2026-10-15 09:21:45,897	PrinterInterface/_run	Printer interface closed printer sender
+2026-10-15 09:21:45,897	PrinterInterface/close	Closing connection to server
+2026-10-15 09:21:45,897	PrinterInterface/run	Printer interface stopped
+2026-10-15 09:21:46,651	MainThread/close	Closing connection to server

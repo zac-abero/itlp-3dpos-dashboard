@@ -1,0 +1,22 @@
+[theme]
+base = "dark"
+primaryColor = "#CFB87C"
+backgroundColor = "#2a2a2a"
+secondaryBackgroundColor = "#121212"
+codeBackgroundColor = "#121212"
+textColor = "#ffffff"
+borderColor = "#7c7c7c"
+showWidgetBorder = true
+baseRadius = "0.3rem"
+buttonRadius = "full"
+font = "sans serif"
+headingFontWeights = [600, 500, 500, 500, 500, 500]
+headingFontSizes = ["3rem", "2.5rem", "2.25rem", "2rem", "1.5rem"]
+chartCategoricalColors = ["#ffc862", "#76aa69", "#800a0a","#ff8700",  "#b0a929", "#6d3fc0", "#3f86c0", "#43c03f", "#ff2020", "#a5dd19",]
+chartSequentialColors = ["#1e1e1e", "#2e1230", "#541b58", "#973380", "#d44985", "#d5667c", "#d16053", "#de9629", "#f9bd64", "#e9dfc9",]
+
+[theme.sidebar]
+backgroundColor = "#121212"
+secondaryBackgroundColor = "#000000"
+codeBackgroundColor = "#2a2a2a"
+borderColor = "#696969"
