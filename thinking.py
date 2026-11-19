@@ -5,7 +5,7 @@
 needs:
 - package everything into a desktop app that sends out for sso
 - create a means to consolidate "job details" and filter through all printer errors to 
-- 
+- create a secure login
 
 
 reach goals: 
