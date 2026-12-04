@@ -1,26 +1,40 @@
 import user_info
 import pandas as pd
-import API_module as printers
+import API_module as printer_api
 from io import StringIO
 
+# helper clean data function? interpreting json -> to df object?
 
 # create python defn to generalize requests
 
-session = printers.user_login(user_info.user_data['username'], user_info.user_data['password'])
+api = printer_api.connect_API()
 
-result = printers.custom_report(session, start="2026-10-27", end="2026-10-27", type="json")
+session = api.user_login(user_info.user_data['username'], user_info.user_data['password'])
 
-job_info = printers.job_info(session, 5946915) # build out job detail api request for 5889667
+result = api.custom_report(session, start="2026-10-27", end="2026-10-27", type="json")
 
-#print(result.text)
+job_info = api.job_info(session, 5946915) # build out job detail api request for 5889667
 
-# payload = result.json()
+# print(result.text)
 
-print(job_info.text)
+payload = result.json()
 
-# df = pd.DataFrame(data=payload["message"])
+# print(job_info.text)
 
-# #df.drop(axis = 0, index = 0, inplace = True)
+# convert json to df
+df = pd.DataFrame(data=payload["message"])
 
+# drop NaN columns
+df.dropna(axis=1, how='any', inplace=True)
+# print(df.columns.tolist())
 
-# df.to_csv('data.csv')
+# replace numeric column names with actual names
+df.columns = df.iloc[0]
+# drop string row that now is column names
+df.drop(df.index[0], inplace=True)
+
+# print(df.head())
+
+# output to csv
+df.to_csv('data.csv')
+

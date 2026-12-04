@@ -8,6 +8,12 @@ needs:
 - create a secure login
 
 
+
+- load data function:
+    call api module to fetch data readout from fed in data range
+    params: (session, start, end, type(csv, json, etc))
+    pass dataframe object or csv? cache session as a csv or cache the entire streamlit session to return to later?
+
 reach goals: 
 
 - case study function : create a method to filter on error types and explore independent job detail logs to a further extent 
