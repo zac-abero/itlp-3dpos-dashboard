@@ -33,8 +33,6 @@ headers = {"Content-Type": "application/x-www-form-urlencoded"}
 # Create a session object to persist cookies and headers, 3DPOS doesn't use an API key so a session instance must be captured
 s = requests.Session()
 
-# 
-
 #functions
 
 class connect_API:
@@ -45,7 +43,7 @@ class connect_API:
         self.s = requests.Session()
 
     # Gain Session instance to be passed through to other calls
-    def get_session(login_response):
+    def get_session(self, login_response):
         # fetch response data
         response_data = login_response.json() 
 
@@ -58,49 +56,49 @@ class connect_API:
     # 3DPOS API Global call implementation functions
 
     # 1. Login
-    def user_login(user, pword):
-        url = base_url + "/apiglobal/login"
+    def user_login(self, user, pword):
+        url = self.base_url + "/apiglobal/login"
 
         # Data to send in the POST body
         payload = {
-            "username": user_info.user_data['username'],
-            "password": user_info.user_data['password']
+            "username": user,
+            "password": pword
         }
 
-        response = s.post(url, data = payload, headers=headers)
-    
+        response = self.s.post(url, data = payload, headers=self.headers)
+
         if(debug):
             print(response)
-        session = get_session(response)
+        session = self.get_session(response)
 
         return session
 
     # 2. Logout
-    def logout(session):
-        url = base_url +  "/apiglobal/loginout"
+    def logout(self, session):
+        url = self.base_url +  "/apiglobal/loginout"
 
         # Data to send in the POST body
         payload = {
-            "username": user_info.user_data['username'],
-            "password": user_info.user_data['password']
+            "username": self.user_data['username'],
+            "password": self.user_data['password']
         }
 
-        response = s.post(url, data = payload, headers=headers)
+        response = self.s.post(url, data = payload, headers=self.headers)
         
         if(debug):
             print(response)
         return response
 
     # 3. Check Session: check if session is valid
-    def check_session(session):
-        url = base_url +  "/apiglobal/check_session"
+    def check_session(self, session):
+        url = self.base_url +  "/apiglobal/check_session"
 
         # Data to send in the POST body
         payload = {
             "session": session,
         }
 
-        response = s.post(url, data = payload, headers=headers)
+        response = self.s.post(url, data = payload, headers=self.headers)
 
         if(debug):
             print(response)
@@ -108,25 +106,25 @@ class connect_API:
 
     # 9. Get detailed job info
 
-    def job_info(session, job_id):
+    def job_info(self, session, job_id):
 
-        url = base_url + "/apiglobal/get_job_info"
+        url = self.base_url + "/apiglobal/get_job_info"
 
         payload = {
         "session": session,
         "job_id": job_id
         }
 
-        response = s.post(url, data=payload, headers=headers)
+        response = self.s.post(url, data=payload, headers=self.headers)
 
         if(debug):
             print(response)
         return response
 
     # 22. Get the custom report for organizational admins/moderators
-    def custom_report(session, start="2026-10-12", end="2026-10-12", type="json", all_fields="1"):
+    def custom_report(self, session, start="2026-10-12", end="2026-10-12", type="json", all_fields="1"):
 
-        url = base_url + "/apiglobal/get_custom_report"
+        url = self.base_url + "/apiglobal/get_custom_report"
 
         payload = {
         "session": session,
@@ -136,9 +134,23 @@ class connect_API:
         "all_fields": all_fields
         }
 
-        response = s.post(url, data=payload, headers=headers)
+        response = self.s.post(url, data=payload, headers=self.headers)
 
         if(debug):
             print(response)
         return response
 
+    # data cleaning function to modify json response to a dataframe object, required for parsing header rows and NaN column headers
+    def respond_to_dataframe(self, response):
+
+        payload = response.json()
+        df = pd.DataFrame(data=payload["message"])
+
+        # drops empty headers
+        df.dropna(axis=1, how='any', inplace=True)
+        # returns first row as column headers
+        df.columns = df.iloc[0]
+        # deletes row 1
+        df.drop(df.index[0], inplace=True)
+
+        return df
