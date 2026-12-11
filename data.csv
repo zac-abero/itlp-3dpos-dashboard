@@ -1,0 +1,24 @@
+,result,message
+id,True,5946915
+status_id,True,77
+datetime,True,2026-11-12 18:36:17
+printer_id,True,132968
+print_time,True,11968
+gif_image,True,
+picture,True,vQ795qHvXfIdplhDREcJXL5IPRVpWhLSxtATuVggfw5zOkEt6e5rwHVpqTbowECC.png
+notes,True,
+file_id,True,22243105
+filename,True,Speaker-plate_22242507_22243080.gcode
+file_size,True,7835261
+printing_duration,True,11449
+material_type,True,PLA
+layer_height,True,0.2
+extruders,True,"[{""t"":190,""col"":""#ff8000"",""n"":4}]"
+weight,True,92.60
+heated_bed,True,t
+heated_bed_temperature,True,60
+raft,True,f
+supports,True,t
+file_cost,True,1.39
+cost,True,1.39
+email,True,caleb.delalio@colorado.edu

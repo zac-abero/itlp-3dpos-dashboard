@@ -141,7 +141,7 @@ class connect_API:
         return response
 
     # data cleaning function to modify json response to a dataframe object, required for parsing header rows and NaN column headers
-    def respond_to_dataframe(self, response):
+    def custom_report_to_df(self, response):
 
         payload = response.json()
         df = pd.DataFrame(data=payload["message"])
@@ -154,3 +154,6 @@ class connect_API:
         df.drop(df.index[0], inplace=True)
 
         return df
+
+    
+# TODO: Generalize this function for all responses
